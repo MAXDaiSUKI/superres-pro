@@ -3,17 +3,12 @@
 > 让任意游戏在 nubia / 红魔骁龙8E5设备上出现系统原生的「超境画质」面板，并解锁最高档位（超分 + 插帧 + 最高档位）。
 > A KernelSU WebUI module that unlocks the stock **Super Resolution / Frame Interpolation** panel for any game on ZTE/nubia 8E5 ROMs.
 
+> [!CAUTION]
+> 此模块由 *AI* 逆向系统开发，并由 *AI* 完成100%的代码。发布前已经过实机测试，但仍然可能会出现尚未发现的问题。
+> **！！！！请谨慎安装！！！！**
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/Platform-Android%2014%2B-green)
 ![Root](https://img.shields.io/badge/Root-KernelSU-blue)
-
----
-## 请注意！
-
-此模块由 *AI* 逆向系统开发，并由 *AI* 完成100%的代码。
-发布前已经过实机测试，但仍然可能会出现尚未发现的问题。
-
-**！！！！请谨慎安装！！！！**
 
 ---
 
